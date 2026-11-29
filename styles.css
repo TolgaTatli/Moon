@@ -1,0 +1,32 @@
+:root{--ink:#111;--bg:#f4f6f8;--card:#fff;--accent:#1d4e89;--line:#6b7280}
+*{box-sizing:border-box}
+html{font-size:100%;scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:1.25rem;overflow-wrap:break-word}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:var(--ink);padding:12px;z-index:9}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--accent);color:#fff}
+.brand{margin:0;font-size:1.5rem;font-weight:700;line-height:1.2;min-width:0}
+.langs{display:flex;gap:6px;flex:none}
+.langs a{display:inline-flex;align-items:center;justify-content:center;min-width:56px;min-height:56px;font-size:1.2rem;font-weight:700;border:2px solid #fff;background:transparent;color:#fff;border-radius:8px;text-decoration:none}
+.langs a[aria-current="page"]{background:#fff;color:var(--accent)}
+main{display:block}
+.wrap{max-width:760px;margin:0 auto;padding:0 12px 24px}
+h1{font-size:2rem;line-height:1.2;margin:.8em 4px .3em}
+.lead{font-size:1.35rem;font-weight:600;margin:8px 4px}
+.wrap>p{margin:0 4px .8em}
+h2{font-size:1.6rem;line-height:1.25;margin:1.2em 4px .5em}
+p{margin:0 0 .8em}
+a{color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #111;outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:56px;padding:14px 16px;background:var(--card);border:2px solid var(--accent);border-radius:10px;color:var(--ink);text-decoration:none}
+.card .t{font-weight:700;font-size:1.3rem;color:var(--accent);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.card .l{font-size:1.1rem}
+.card:hover{background:#eef3f9}
+.panel{background:var(--card);border-radius:10px;padding:18px 16px;border:1px solid #cfd4da;margin:24px 0}
+.panel h2{margin:.2em 0 .5em}
+.list{margin:0;padding-left:1.3em}.list li{margin:0 0 .6em}
+footer{max-width:760px;margin:0 auto;padding:12px 16px 32px;font-size:1.05rem}
+@media(min-width:700px){.cards{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media(forced-colors:active){.card{border:2px solid CanvasText}}
+@media print{.langs,.skip{display:none}body{background:#fff;font-size:12pt}.card{border:1pt solid #000}}

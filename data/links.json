@@ -1,0 +1,35 @@
+{
+ "conoce-tus-derechos-az": [
+  "ser-querido-detenido-az",
+  "renueva-daca-az",
+  "escuela-para-todos-az"
+ ],
+ "ser-querido-detenido-az": [
+  "conoce-tus-derechos-az",
+  "renueva-daca-az",
+  "es-real-esta-llamada-az"
+ ],
+ "renueva-daca-az": [
+  "conoce-tus-derechos-az",
+  "ser-querido-detenido-az",
+  "verifica-tu-ayuda-az"
+ ],
+ "escuela-para-todos-az": [
+  "conoce-tus-derechos-az",
+  "renueva-daca-az"
+ ],
+ "verifica-tu-ayuda-az": [
+  "renueva-daca-az",
+  "ser-querido-detenido-az"
+ ],
+ "calor-ayuda-phx": [],
+ "es-real-esta-llamada-az": [
+  "ser-querido-detenido-az",
+  "verifica-tu-ayuda-az",
+  "verifica-vivienda-sobria-az"
+ ],
+ "verifica-vivienda-sobria-az": [
+  "es-real-esta-llamada-az",
+  "verifica-tu-ayuda-az"
+ ]
+}

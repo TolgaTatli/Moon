@@ -3,7 +3,7 @@
 Standard library only. Run from the repo root: python3 -I scripts/build.py"""
 import json, html, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://brianallengit.github.io/"
+SITE = "https://camino.earth/"
 E = lambda s: html.escape(s, quote=True)
 sites = json.load(open(f"{ROOT}/data/sites.json", encoding="utf-8"))
 links = json.load(open(f"{ROOT}/data/links.json", encoding="utf-8"))

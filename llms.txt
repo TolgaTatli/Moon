@@ -3,21 +3,21 @@
 > A hub of free web tools in Spanish and English for people in Phoenix and Arizona: immigration rights, DACA renewal timing, school enrollment, notary fraud, a detained relative, heat, sober living and scam checks, and a resume builder. Each tool summarizes official sources, links to free help and says when its facts were checked. No tracking, no cookies, no ads, no accounts. Not legal advice.
 
 ## Tools
-- [Know your rights / Conoce tus derechos](https://brianallengit.github.io/conoce-tus-derechos-az/): What to do if immigration shows up and where to find free legal help in Arizona. (facts checked on 2026-11-27)
-- [Renew your DACA / Renueva tu DACA](https://brianallengit.github.io/renueva-daca-az/): Enter the date your DACA expires and see the renewal window USCIS recommends. (facts checked on 2026-11-27)
-- [School for all / Escuela para todos](https://brianallengit.github.io/escuela-para-todos-az/): What official sources say about enrolling your child in public school and where to complain. (facts checked on 2026-11-27)
-- [Check who is helping with your immigration case / Verifica a quien te ayuda con inmigración](https://brianallengit.github.io/verifica-tu-ayuda-az/): Check whether the person helping with your immigration case is on the official lists, and report notary fraud. (facts checked on 2026-11-27)
-- [A loved one was detained / Un ser querido detenido](https://brianallengit.github.io/ser-querido-detenido-az/): Guides made by organizations for families of people detained by ICE, with the official tools. (facts checked on 2026-11-27)
-- [It is very hot / Hace mucho calor](https://brianallengit.github.io/calor-ayuda-phx/): Where to cool off in Phoenix, who to call (211) and when to call 911 for heat stroke. (facts checked on 2026-11-27)
-- [Check a sober living home / Verifica tu vivienda sobria](https://brianallengit.github.io/verifica-vivienda-sobria-az/): Warning signs and how to check the license before you move into a sober living home in Arizona. (facts checked on 2026-11-28)
-- [Is this call or ad real? / ¿Es real esta llamada o anuncio?](https://brianallengit.github.io/es-real-esta-llamada-az/): How to spot fake addiction help lines and fake bail calls in Arizona. (facts checked on 2026-11-28)
-- [Is this person really a lawyer? / ¿Es abogado de verdad?](https://brianallengit.github.io/es-abogado-de-verdad-az/): A notary cannot give immigration legal help. Three questions, where to look the person up and free or low-cost help. (facts checked on 2026-11-29)
-- [Get your ID back / Recupera tu identificación](https://brianallengit.github.io/recupera-tu-identificacion-az/): What to do first if you lost your ID or never had one in Arizona: free help, and what the ID card and birth certificate cost. (facts checked on 2026-11-30)
+- [Know your rights / Conoce tus derechos](https://camino.earth/conoce-tus-derechos-az/): What to do if immigration shows up and where to find free legal help in Arizona. (facts checked on 2026-11-27)
+- [Renew your DACA / Renueva tu DACA](https://camino.earth/renueva-daca-az/): Enter the date your DACA expires and see the renewal window USCIS recommends. (facts checked on 2026-11-27)
+- [School for all / Escuela para todos](https://camino.earth/escuela-para-todos-az/): What official sources say about enrolling your child in public school and where to complain. (facts checked on 2026-11-27)
+- [Check who is helping with your immigration case / Verifica a quien te ayuda con inmigración](https://camino.earth/verifica-tu-ayuda-az/): Check whether the person helping with your immigration case is on the official lists, and report notary fraud. (facts checked on 2026-11-27)
+- [A loved one was detained / Un ser querido detenido](https://camino.earth/ser-querido-detenido-az/): Guides made by organizations for families of people detained by ICE, with the official tools. (facts checked on 2026-11-27)
+- [It is very hot / Hace mucho calor](https://camino.earth/calor-ayuda-phx/): Where to cool off in Phoenix, who to call (211) and when to call 911 for heat stroke. (facts checked on 2026-11-27)
+- [Check a sober living home / Verifica tu vivienda sobria](https://camino.earth/verifica-vivienda-sobria-az/): Warning signs and how to check the license before you move into a sober living home in Arizona. (facts checked on 2026-11-28)
+- [Is this call or ad real? / ¿Es real esta llamada o anuncio?](https://camino.earth/es-real-esta-llamada-az/): How to spot fake addiction help lines and fake bail calls in Arizona. (facts checked on 2026-11-28)
+- [Is this person really a lawyer? / ¿Es abogado de verdad?](https://camino.earth/es-abogado-de-verdad-az/): A notary cannot give immigration legal help. Three questions, where to look the person up and free or low-cost help. (facts checked on 2026-11-29)
+- [Get your ID back / Recupera tu identificación](https://camino.earth/recupera-tu-identificacion-az/): What to do first if you lost your ID or never had one in Arizona: free help, and what the ID card and birth certificate cost. (facts checked on 2026-11-30)
 - [Fresh Start Resume / Fresh Start Resume](https://brianallengit.github.io/fresh-start-resume/): Build a one-page resume, free and private, in English or Spanish. Save it as a PDF. (no outside facts to check)
 
 ## Pages
-- [Hub in Spanish](https://brianallengit.github.io/): the list above, in Spanish.
-- [Hub in English](https://brianallengit.github.io/en/): the list above, in English.
+- [Hub in Spanish](https://camino.earth/): the list above, in Spanish.
+- [Hub in English](https://camino.earth/en/): the list above, in English.
 
 ## Limits
 - The tools give information from official sources. They do not give legal, medical or career advice.

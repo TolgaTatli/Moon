@@ -4,7 +4,7 @@ import https from 'node:https'; import zlib from 'node:zlib'; import fs from 'no
 import { createRequire } from 'node:module'; const require = createRequire(import.meta.url);
 const { chromium } = require('playwright-core'); const axeSrc = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
 const lighthouse = (await import('lighthouse')).default; const chromeLauncher = require('chrome-launcher');
-const [out, mode, ...slugs] = process.argv.slice(2); const SEO = '/sites'; const HUB = process.env.HUB_DIR || 'brianallengit.github.io'; const HOST = 'brianallengit.github.io';
+const [out, mode, ...slugs] = process.argv.slice(2); const SEO = '/sites'; const HUB = process.env.HUB_DIR || 'brianallengit.github.io'; const HOST = 'camino.earth';
 const CHROME = fs.readdirSync('/ms-playwright').filter(d => d.startsWith('chromium-'))[0]; const exe = `/ms-playwright/${CHROME}/chrome-linux/chrome`;
 const types = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', png: 'image/png', svg: 'image/svg+xml', xml: 'application/xml', txt: 'text/plain; charset=utf-8', webmanifest: 'application/manifest+json', json: 'application/json', jpg: 'image/jpeg', gif: 'image/gif' };
 let server;
